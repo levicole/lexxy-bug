@@ -1,0 +1,2 @@
+class LexxyController < ApplicationController
+end
