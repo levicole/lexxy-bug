@@ -62,4 +62,4 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "lexxy", "~> 0.1.3.beta"
+gem "lexxy", "~> 0.1.6.beta"
